@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Search — KnowLawGo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1 class="text-2xl sm:text-3xl font-bold">Search Articles</h1>
+      <p class="small-muted">Find answers to your legal questions</p>
+      <nav class="nav">
+        <a href="index.html" class="bg-white text-slate-800">Home</a>
+        <a href="countries.html">By Country</a>
+        <a href="topics.html">By Topic</a>
+        <a href="search.html">Search</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <div class="max-w-xl mx-auto mb-6">
+      <input id="searchBox" class="search-input" placeholder="Search articles (title, country, topic)..." />
+    </div>
+    <div id="searchResults" class="grid"></div>
+  </main>
+  <footer class="footer">KnowLawGo · Educational information only</footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>KnowLawGo — Global Law, Simplified</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1 class="text-3xl sm:text-4xl font-bold">Global Law, <span class="text-yellow-300">Simplified</span></h1>
+      <p class="small-muted">Understand laws in plain language — from any country, any topic.</p>
+      <nav class="nav">
+        <a href="index.html" class="bg-white text-slate-800">Home</a>
+        <a href="countries.html">By Country</a>
+        <a href="topics.html">By Topic</a>
+        <a href="search.html">Search</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="card mb-6 text-center">
+      <h2 class="text-2xl font-semibold">Latest Articles</h2>
+      <p class="small-muted">Fresh legal knowledge, simplified</p>
+      <div id="latest" class="grid mt-4"></div>
+    </section>
+    <section class="card">
+      <h3 class="font-semibold text-lg">Quick Links</h3>
+      <div class="grid mt-4">
+        <a class="p-4 card" href="countries.html">Browse by Country</a>
+        <a class="p-4 card" href="topics.html">Browse by Topic</a>
+        <a class="p-4 card" href="search.html">Search Articles</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">KnowLawGo · Educational information only · Not legal advice</footer>
+  <script src="app.js"></script>
+</body>
+</html>

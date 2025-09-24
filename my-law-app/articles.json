@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "country": "United States",
+    "topic": "immigration",
+    "title": "US Visa Basics",
+    "summary": "Overview of major US visa categories and requirements.",
+    "content": "# US Visa Basics\n\nThis article explains common US visa types and processes...",
+    "reading_time": 6
+  },
+  {
+    "id": 2,
+    "country": "India",
+    "topic": "housing",
+    "title": "Tenant Rights in India",
+    "summary": "Key rights and procedures for tenants in India.",
+    "content": "# Tenant Rights in India\n\nThis article explains tenant protections...",
+    "reading_time": 5
+  },
+  {
+    "id": 3,
+    "country": "Germany",
+    "topic": "business",
+    "title": "Starting a Business in Germany",
+    "summary": "Steps and legal requirements to start a business.",
+    "content": "# Starting a Business in Germany\n\nThis article covers the basics...",
+    "reading_time": 7
+  }
+]
